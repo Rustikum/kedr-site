@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f0d0b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="КЕДР">
+
+  <title>Бронирование столика — КЕДР</title>
+  <meta name="description" content="Забронировать столик в ресторане КЕДР: зал, веранда или кальянная зона. Подтверждаем звонком за 15 минут.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+
+      <a href="index.html" class="logo">
+        <span class="logo__mark">К</span>
+        <span class="logo__text">КЕДР</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="index.html#hookah">Кальянная</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+
+      <a href="booking.html" class="btn btn--small nav-cta">Забронировать</a>
+
+      <button class="burger" id="burger"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <div class="container page-head">
+      <h1>Бронирование столика</h1>
+      <p>
+        Оставьте заявку — перезвоним в течение 15 минут в рабочее время
+        и подтвердим бронь.
+      </p>
+    </div>
+
+    <div class="section">
+      <div class="container booking">
+
+        <div>
+          <form class="form" id="bookingForm" novalidate>
+
+            <div class="form__row">
+
+              <div class="field">
+                <label for="name">Имя</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Как к вам обращаться"
+                       autocomplete="name"
+                       enterkeyhint="next">
+                <span class="error-text">Укажите имя — хотя бы два символа</span>
+              </div>
+
+              <div class="field">
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="+7 (___) ___-__-__"
+                       autocomplete="tel"
+                       inputmode="tel"
+                       enterkeyhint="next">
+                <span class="error-text">Введите номер полностью — 11 цифр</span>
+              </div>
+
+            </div>
+
+            <div class="form__row">
+
+              <div class="field">
+                <label for="date">Дата</label>
+                <input type="date" id="date" name="date" autocomplete="off">
+                <span class="error-text">Выберите дату (не раньше сегодня)</span>
+              </div>
+
+              <div class="field">
+                <label for="time">Время</label>
+                <input type="time" id="time" name="time"
+                       min="12:00" max="23:30" autocomplete="off">
+                <span class="error-text">Выберите время между 12:00 и 23:30</span>
+              </div>
+
+            </div>
+
+            <div class="form__row">
+
+              <div class="field">
+                <label for="guests">Гостей</label>
+                <select id="guests" name="guests">
+                  <option value="1">1 человек</option>
+                  <option value="2" selected>2 человека</option>
+                  <option value="3">3 человека</option>
+                  <option value="4">4 человека</option>
+                  <option value="5">5 человек</option>
+                  <option value="6">6 человек</option>
+                  <option value="7">7 человек</option>
+                  <option value="8">8 человек</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="zone">Зона</label>
+                <select id="zone" name="zone">
+                  <option value="hall">Основной зал</option>
+                  <option value="terrace">Веранда</option>
+                  <option value="hookah">Кальянная</option>
+                  <option value="any">Любая свободная</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="field">
+              <label for="comment">Пожелания</label>
+              <textarea id="comment" name="comment" placeholder="Например: стол у окна, детское кресло, день рождения"></textarea>
+            </div>
+
+            <label class="checkbox">
+              <input type="checkbox" id="agree" name="agree">
+              <span>Согласен на обработку персональных данных</span>
+            </label>
+            <span class="error-text error-text--agree" id="agreeError">
+              Без согласия мы не можем принять заявку
+            </span>
+
+            <button type="submit" class="btn">Отправить заявку</button>
+
+          </form>
+
+          <div class="form__success" id="formSuccess">
+            <h3>Заявка принята</h3>
+            <p>
+              Спасибо! Мы записали вашу бронь и перезвоним для подтверждения.
+              Если планы изменятся — позвоните нам напрямую.
+            </p>
+            <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+          </div>
+        </div>
+
+        <aside class="booking__aside">
+          <h3>Как это работает</h3>
+          <p>1. Оставляете заявку на сайте.</p>
+          <p>2. Мы перезваниваем и подтверждаем время.</p>
+          <p>3. Стол держим 20 минут после назначенного времени.</p>
+
+          <hr>
+
+          <h3>Если нужно срочно</h3>
+          <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+          <p>Ежедневно, 12:00–00:00</p>
+
+          <hr>
+
+          <h3>Большие компании</h3>
+          <p>
+            От 10 человек — отдельная заявка и предоплата.
+            Напишите на <a href="mailto:hello@kedr.example">hello@kedr.example</a>.
+          </p>
+        </aside>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div>
+        <p class="footer__logo">КЕДР</p>
+        <p class="footer__small">Ресторан и кальянная</p>
+      </div>
+
+      <nav class="footer__nav">
+        <a href="menu.html">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="booking.html">Бронирование</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+
+      <p class="footer__small">
+        &copy; <span id="year">2026</span> КЕДР. Все права защищены.
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

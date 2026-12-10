@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f0d0b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="КЕДР">
+
+  <title>Галерея — КЕДР</title>
+  <meta name="description" content="Фотографии ресторана КЕДР: основной зал, бар, веранда и кальянная зона.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+
+      <a href="index.html" class="logo">
+        <span class="logo__mark">К</span>
+        <span class="logo__text">КЕДР</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="index.html#hookah">Кальянная</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+
+      <a href="booking.html" class="btn btn--small nav-cta">Забронировать</a>
+
+      <button class="burger" id="burger"
+              aria-label="Открыть меню"
+              aria-expanded="false"
+              aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <div class="container page-head">
+      <h1>Галерея</h1>
+      <p>
+        Зал, бар, веранда и кальянная зона. Нажмите на фото, чтобы посмотреть крупнее.
+      </p>
+    </div>
+
+    <div class="section">
+      <div class="container">
+
+        <div class="gallery-grid">
+
+          <img src="img/hall-1.svg" alt="Основной зал ресторана" loading="lazy" decoding="async">
+          <img src="img/hall-2.svg" alt="Столы у окна" loading="lazy" decoding="async">
+          <img src="img/hall-3.svg" alt="Барная стойка" loading="lazy" decoding="async">
+          <img src="img/hall-4.svg" alt="Летняя веранда" loading="lazy" decoding="async">
+          <img src="img/hall-5.svg" alt="Кальянная зона с диванами" loading="lazy" decoding="async">
+          <img src="img/hall-6.svg" alt="Вход и вывеска" loading="lazy" decoding="async">
+          <img src="img/dish-1.svg" alt="Стейк на углях" loading="lazy" decoding="async">
+          <img src="img/dish-2.svg" alt="Печёные овощи" loading="lazy" decoding="async">
+          <img src="img/hookah-2.svg" alt="Кальян на столе" loading="lazy" decoding="async">
+
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div>
+        <p class="footer__logo">КЕДР</p>
+        <p class="footer__small">Ресторан и кальянная</p>
+      </div>
+
+      <nav class="footer__nav">
+        <a href="menu.html">Меню</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="booking.html">Бронирование</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+
+      <p class="footer__small">
+        &copy; <span id="year">2026</span> КЕДР. Все права защищены.
+      </p>
+
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <img src="" alt="Просмотр фотографии" id="lightboxImg">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

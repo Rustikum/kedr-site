@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4a3a26"/>
+      <stop offset="100%" stop-color="#2a2118"/>
+    </linearGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="341" cy="235" r="103" fill="#c9964d" opacity="0.07"/><circle cx="505" cy="325" r="109" fill="#c9964d" opacity="0.07"/><circle cx="192" cy="114" r="92" fill="#c9964d" opacity="0.07"/><rect x="245" y="430" width="224" height="88" rx="10" fill="#4a3a26" opacity="0.55"/><rect x="70" y="388" width="283" height="74" rx="10" fill="#4a3a26" opacity="0.55"/><rect x="224" y="395" width="194" height="46" rx="10" fill="#4a3a26" opacity="0.55"/>
+  <rect width="800" height="600" fill="url(#v)"/>
+  <text x="40" y="560" font-family="Georgia, serif" font-size="26" fill="#f2ece3" opacity="0.75">Кальянная зона</text>
+</svg>
